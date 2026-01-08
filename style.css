@@ -250,6 +250,124 @@ p {
     margin: 5px 0 0 0;
 }
 
+/* Gallery */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    position: relative;
+    border: 1px solid #333;
+    cursor: pointer;
+    overflow: hidden;
+    height: 200px;
+    background: #000;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s, filter 0.3s;
+    opacity: 0.8;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+    opacity: 1;
+    filter: contrast(1.2) saturate(0);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 0, 60, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+    letter-spacing: 2px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    text-shadow: 0 0 5px var(--accent-red);
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* Gallery Modal */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background: #111;
+    border: 1px solid var(--accent-red);
+    max-width: 90vw;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 50px rgba(255, 0, 60, 0.1);
+}
+
+.modal-header {
+    background: var(--accent-red);
+    color: #000;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-family: var(--font-main);
+}
+
+.close-btn {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.close-btn:hover {
+    color: #fff;
+}
+
+.modal-body {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+#modal-img {
+    max-width: 100%;
+    max-height: 70vh;
+    object-fit: contain;
+    border-bottom: 1px solid #333;
+}
+
+.modal-caption {
+    padding: 15px;
+    margin: 0;
+    color: var(--text-dim);
+    font-family: var(--font-doc);
+    font-size: 0.9rem;
+}
+
 /* Buttons */
 .btn-glitch {
     background: transparent;

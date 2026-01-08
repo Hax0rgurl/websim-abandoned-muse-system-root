@@ -102,5 +102,43 @@ setInterval(() => {
     }
 }, 2000);
 
+// Gallery Modal Logic
+const modal = document.getElementById('gallery-modal');
+const modalImg = document.getElementById('modal-img');
+const modalTitle = document.getElementById('modal-title');
+const modalDesc = document.getElementById('modal-desc');
+const modalClose = document.getElementById('modal-close');
+const galleryItems = document.querySelectorAll('.gallery-item');
+
+galleryItems.forEach(item => {
+    item.addEventListener('click', () => {
+        const imgSrc = item.querySelector('img').src;
+        const title = item.dataset.title;
+        const desc = item.dataset.desc;
+
+        modalImg.src = imgSrc;
+        modalTitle.textContent = title;
+        modalDesc.textContent = desc;
+        
+        modal.style.display = 'flex';
+        
+        // Play click sound
+        if (!isMuted) {
+            sounds.click.currentTime = 0;
+            sounds.click.play();
+        }
+    });
+});
+
+modalClose.addEventListener('click', () => {
+    modal.style.display = 'none';
+});
+
+modal.addEventListener('click', (e) => {
+    if (e.target === modal) {
+        modal.style.display = 'none';
+    }
+});
+
 // Initialize
 console.log("%c ABANDONED MUSE // SYSTEM READY", "color: #ff003c; font-size: 20px; font-weight: bold; background: #000; padding: 10px;");

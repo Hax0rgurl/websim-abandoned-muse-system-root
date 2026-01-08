@@ -31,6 +31,7 @@
                 <li class="nav-item" data-target="manifesto">/usr/manifesto</li>
                 <li class="nav-item" data-target="campaigns">/sys/campaigns</li>
                 <li class="nav-item" data-target="assets">/bin/assets</li>
+                <li class="nav-item" data-target="gallery">/img/gallery</li>
                 <li class="nav-item" data-target="video">/media/intro.mp4</li>
             </ul>
 
@@ -178,6 +179,44 @@
                 </div>
             </section>
 
+            <!-- SECTION: GALLERY -->
+            <section id="gallery" class="content-section">
+                <h1>Visual Evidence</h1>
+                <p>Recovered imagery from the archives. Context: <span class="redacted">UNKNOWN</span>.</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-title="SURVEILLANCE_LOG_04" data-desc="Footage recovered from Sector 7. The hallway was supposed to be empty.">
+                        <img src="gallery_cctv.png" alt="CCTV Footage">
+                        <div class="gallery-overlay">VIEW_LOG</div>
+                    </div>
+                    
+                    <div class="gallery-item" data-title="DATA_CORRUPTION_A7" data-desc="Visual representation of the virus payload. Beautiful destruction.">
+                        <img src="gallery_datamosh.png" alt="Datamosh">
+                        <div class="gallery-overlay">ANALYZE</div>
+                    </div>
+                    
+                    <div class="gallery-item" data-title="SCHEMATIC_MK2" data-desc="Blueprint for the auditory transmission device. Patent pending.">
+                        <img src="gallery_blueprint.png" alt="Blueprint">
+                        <div class="gallery-overlay">DECRYPT</div>
+                    </div>
+
+                    <div class="gallery-item" data-title="SIGNAL_NOISE" data-desc="Raw static capture from the dead channel.">
+                        <img src="noise_texture.png" alt="Static">
+                        <div class="gallery-overlay">LISTEN</div>
+                    </div>
+
+                    <div class="gallery-item" data-title="SEAL_OF_APPROVAL" data-desc="The old world authority. Now obsolete.">
+                        <img src="logo_seal.png" alt="Seal" style="padding: 20px; background: #fff;">
+                        <div class="gallery-overlay">OBSERVE</div>
+                    </div>
+
+                    <div class="gallery-item" data-title="THE_SIGIL" data-desc="The new mark. We are everywhere.">
+                        <img src="logo_sigil.png" alt="Sigil">
+                        <div class="gallery-overlay">JOIN</div>
+                    </div>
+                </div>
+            </section>
+
              <!-- SECTION: VIDEO -->
              <section id="video" class="content-section">
                 <h1>Broadcast Log</h1>
@@ -187,6 +226,20 @@
             </section>
 
         </main>
+    </div>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span id="modal-title">TITLE</span>
+                <span id="modal-close" class="close-btn">[X]</span>
+            </div>
+            <div class="modal-body">
+                <img id="modal-img" src="" alt="Evidence">
+                <p id="modal-desc" class="modal-caption">Description text.</p>
+            </div>
+        </div>
     </div>
 
     <script src="main.js"></script>
