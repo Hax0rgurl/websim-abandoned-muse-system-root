@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABANDONED MUSE // SYSTEM ROOT</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://esm.sh/three@0.160.0"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <div class="crt-overlay crt-flicker"></div>
+
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand-header">
+                <img src="logo_sigil.png" alt="Sigil" class="brand-logo">
+                <div style="font-weight: bold; letter-spacing: 2px;">ABANDONED MUSE</div>
+                <div style="font-size: 0.7rem; color: #666;">v1.0.4 // UNSTABLE</div>
+            </div>
+
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="home">/root/home</li>
+                <li class="nav-item" data-target="manifesto">/usr/manifesto</li>
+                <li class="nav-item" data-target="campaigns">/sys/campaigns</li>
+                <li class="nav-item" data-target="assets">/bin/assets</li>
+                <li class="nav-item" data-target="video">/media/intro.mp4</li>
+            </ul>
+
+            <div class="status-bar">
+                <div>CONN: ENCRYPTED</div>
+                <div id="clock">00:00:00</div>
+            </div>
+            
+            <button id="mute-btn" style="margin-top:10px; background:none; border:1px solid #333; color:#666; cursor:pointer;">[MUTE AUDIO]</button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-viewport">
+            
+            <!-- SECTION: HOME -->
+            <section id="home" class="content-section active">
+                <div class="glitch-text" style="margin-bottom: 20px; color: var(--accent-red);">WARNING: AUTHORIZED PERSONNEL ONLY</div>
+                <h1>Welcome to the Void</h1>
+                
+                <p>You have accessed the internal network of <span class="redacted">Abandoned Muse</span>.</p>
+                <p>We are not a brand. We are a signal interruption. In a world of optimized content and algorithmic slavery, we provide the noise that wakes you up.</p>
+                
+                <div class="code-block">
+> SYSTEM CHECK...
+> DETECTING INTERFERENCE...
+> UPLOAD COMPLETE.
+> THE MUSE IS WATCHING.
+                </div>
+
+                <div class="warning-box">
+                    <strong>LATEST TRANSMISSION:</strong>
+                    <p>"Do not adjust your set. The glitch is the message."</p>
+                </div>
+
+                <div style="margin-top: 50px; text-align: center; opacity: 0.5;">
+                    <img src="logo_seal.png" width="150" alt="Corrupted Seal">
+                </div>
+            </section>
+
+            <!-- SECTION: MANIFESTO -->
+            <section id="manifesto" class="content-section">
+                <h1>Classified Profile</h1>
+                
+                <div class="manifesto-doc">
+                    <p><strong>SUBJECT:</strong> ABANDONED MUSE</p>
+                    <p><strong>STATUS:</strong> ACTIVE // THREAT LEVEL HIGH</p>
+                    <hr style="border: 0; border-bottom: 1px dashed #444; margin: 20px 0;">
+                    
+                    <p>Abandoned Muse represents intelligence, rebellion, and liminal beauty. It is a refusal to conform to the sanitized, corporate-friendly aesthetic of the modern web.</p>
+                    
+                    <p>We believe that <span class="redacted">perfection is a lie</span> sold to you by algorithms designed to keep you docile. True creativity exists in the errors, the artifacts, the forgotten archives of a history that never happened.</p>
+                    
+                    <h3>CORE PHILOSOPHY</h3>
+                    <p>1. <strong>Embrace the Glitch:</strong> Flaws are fingerprints. Perfection is mass production.</p>
+                    <p>2. <strong>Hide the Truth:</strong> Information should be earned, not fed. We value the encrypted, the hidden, the esoteric.</p>
+                    <p>3. <strong>Disrupt the Signal:</strong> If you are comfortable, you are not paying attention.</p>
+                    
+                    <br>
+                    <p style="font-family: 'Share Tech Mono'; color: var(--accent-red);">"WE ARE THE STATIC BETWEEN THE CHANNELS."</p>
+                </div>
+            </section>
+
+            <!-- SECTION: CAMPAIGNS -->
+            <section id="campaigns" class="content-section">
+                <h1>Active Operations</h1>
+
+                <div style="border-left: 2px solid var(--accent-red); padding-left: 20px; margin-bottom: 40px;">
+                    <h2>ARC 1: Broadcast Interference</h2>
+                    <p class="status-indicator" style="color: var(--accent-green);">STATUS: DEPLOYED</p>
+                    <p>The brand slowly hijacks feeds. Glitches appear in standard content. The logo acts as a virus spreading through the visual timeline.</p>
+                    <div class="code-block">TAGLINE: "INTERRUPT YOUR PROGRAMMING."</div>
+                </div>
+
+                <div style="border-left: 2px solid #666; padding-left: 20px; margin-bottom: 40px;">
+                    <h2>ARC 2: The Archive</h2>
+                    <p class="status-indicator" style="color: yellow;">STATUS: PENDING</p>
+                    <p>Hidden files, repressed memories, and conspiracies appear. The visual language shifts to redacted documents, microfiche textures, and MKUltra aesthetics.</p>
+                    <div class="code-block">TAGLINE: "SOME FILES WERE NEVER MEANT TO BE OPENED."</div>
+                </div>
+
+                <div style="border-left: 2px solid #666; padding-left: 20px;">
+                    <h2>ARC 3: Psychological Experiment</h2>
+                    <p class="status-indicator" style="color: var(--accent-red);">STATUS: CLASSIFIED</p>
+                    <p>The audience becomes the subject. Interactive tests, psychological profiling, and direct challenges to the viewer's perception of reality.</p>
+                    <div class="code-block">TAGLINE: "ARE YOU WATCHING US, OR ARE WE WATCHING YOU?"</div>
+                </div>
+            </section>
+
+            <!-- SECTION: ASSETS -->
+            <section id="assets" class="content-section">
+                <h1>Asset Library</h1>
+                <p>Authorized usage only. Violation will result in immediate termination.</p>
+
+                <h2>Social Media Banners</h2>
+                <div class="asset-grid">
+                    <!-- X Banner -->
+                    <div class="asset-card">
+                        <div class="asset-preview ar-x" style="background: linear-gradient(45deg, #000, #222); border-bottom: 2px solid var(--accent-red);">
+                            <span style="letter-spacing: 5px; color: #fff;">ABANDONED MUSE // X</span>
+                        </div>
+                        <div class="asset-info">
+                            <h3>X / Twitter Banner</h3>
+                            <p>1500x500 px</p>
+                            <button class="btn-glitch" onclick="alert('Downloading encrypted packet...')">Decrypt</button>
+                        </div>
+                    </div>
+
+                    <!-- YouTube -->
+                    <div class="asset-card">
+                        <div class="asset-preview ar-youtube" style="background: url('noise_texture.png'); background-size: cover;">
+                            <div style="background: rgba(0,0,0,0.7); padding: 10px; border: 1px solid #fff;">SUBSCRIBE TO THE SIGNAL</div>
+                        </div>
+                        <div class="asset-info">
+                            <h3>YouTube Channel Art</h3>
+                            <p>2560x1440 px</p>
+                            <button class="btn-glitch" onclick="alert('Downloading encrypted packet...')">Decrypt</button>
+                        </div>
+                    </div>
+
+                    <!-- LinkedIn -->
+                    <div class="asset-card">
+                        <div class="asset-preview ar-linkedin" style="background: #111; display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+                            <span>PROFESSIONAL</span> <span>//</span> <span>DISRUPTOR</span>
+                        </div>
+                        <div class="asset-info">
+                            <h3>LinkedIn Cover</h3>
+                            <p>1584x396 px</p>
+                            <button class="btn-glitch" onclick="alert('Downloading encrypted packet...')">Decrypt</button>
+                        </div>
+                    </div>
+                </div>
+
+                <h2>Mobile Assets</h2>
+                <div class="asset-grid">
+                    <div class="asset-card">
+                        <div class="asset-preview ar-story" style="background: radial-gradient(circle, #330000, #000);">
+                            <div style="writing-mode: vertical-rl; text-orientation: mixed; color: var(--accent-red);">TRANSMISSION</div>
+                        </div>
+                        <div class="asset-info">
+                            <h3>IG Story Background</h3>
+                            <p>1080x1920 px</p>
+                            <button class="btn-glitch">Decrypt</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+             <!-- SECTION: VIDEO -->
+             <section id="video" class="content-section">
+                <h1>Broadcast Log</h1>
+                <div style="width: 100%; height: 600px; background: #000; border: 1px solid #333; position: relative;">
+                    <iframe src="remotion_index.html" style="width: 100%; height: 100%; border: none;"></iframe>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
